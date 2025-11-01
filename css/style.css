@@ -1,0 +1,99 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  background-color: #f0f0f0;
+  text-transform: lowercase;
+  min-height: 720px;
+}
+
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  background-color: #ddd;
+  max-width: 960px;
+}
+
+
+header,
+nav,
+footer,
+section,
+article,
+aside {
+  margin: 5px;
+  padding: 10px;
+  border: 1px solid #000;
+  background-color: #eee;
+  text-align: center;
+}
+
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+
+.left-col {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+}
+
+
+.right-col {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+
+}
+
+
+.right-col>article {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.right-col>article>.article-content {
+  display: flex;
+  flex: 1;
+}
+
+
+.right-col>article>.article-content>p {
+  flex: 2;
+  width: 40px;
+  height: 180x;
+  margin: 5px;
+  margin-right: 5px;
+  padding-top: 100px;
+  border: 1px solid #000000;
+  text-align: center;
+}
+
+
+.right-col>article>.article-content>aside {
+  flex: 1;
+  width: 4px;
+  height: 124px;
+  margin: 5px;
+  padding-top: 20%;
+}
+
+.right-col>article>header,
+.p,
+footer {
+  margin: 5px;
+  border: 1px solid #000000;
+
+}
+
+
+.left-col>nav {
+  flex-grow: 1;
+}
